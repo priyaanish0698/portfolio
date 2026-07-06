@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kalavani A — Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Kalavani A, a full-stack developer intern working with HTML, CSS, JavaScript, Bootstrap, Node.js and Express.js." />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 CSS -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Custom cursor glow ===== -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-editor" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#top">
+      <span class="brand-bracket">&lt;</span>Kalavani<span class="brand-bracket">/&gt;</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <i class="bi bi-list"></i>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#about"><span class="tag">01</span>about.js</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills"><span class="tag">02</span>skills.js</a></li>
+        <li class="nav-item"><a class="nav-link" href="#internship"><span class="tag">03</span>internship.js</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects"><span class="tag">04</span>projects.js</a></li>
+        <li class="nav-item">
+          <a class="btn btn-terminal ms-lg-2" href="#contact">
+            <i class="bi bi-terminal"></i> connect()
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO : CODE EDITOR WINDOW ===== -->
+<header id="top" class="hero">
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-7">
+        <p class="eyebrow"><span class="dot-live"></span>status: currently_interning</p>
+
+        <div class="editor-window" data-aos>
+          <div class="editor-titlebar">
+            <div class="editor-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="editor-tabs">
+              <button class="editor-tab active" data-target="#top">developer.js</button>
+              <button class="editor-tab" data-target="#skills">stack.js</button>
+              <button class="editor-tab" data-target="#projects">projects.js</button>
+            </div>
+          </div>
+          <div class="editor-body">
+            <pre class="code-block"><code
+><span class="ln">1</span><span class="tok-key">const</span> <span class="tok-var">developer</span> <span class="tok-op">=</span> <span class="tok-punc">{</span>
+<span class="ln">2</span>  <span class="tok-prop">name</span><span class="tok-punc">:</span> <span class="tok-str">"Kalavani A"</span><span class="tok-punc">,</span>
+<span class="ln">3</span>  <span class="tok-prop">role</span><span class="tok-punc">:</span> <span class="tok-str">"Full-Stack Developer Intern"</span><span class="tok-punc">,</span>
+<span class="ln">4</span>  <span class="tok-prop">stack</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-str">"HTML"</span><span class="tok-punc">,</span> <span class="tok-str">"CSS"</span><span class="tok-punc">,</span> <span class="tok-str">"JS"</span><span class="tok-punc">,</span> <span class="tok-str">"Bootstrap"</span><span class="tok-punc">,</span> <span class="tok-str">"Node.js"</span><span class="tok-punc">,</span> <span class="tok-str">"Express"</span><span class="tok-punc">]</span><span class="tok-punc">,</span>
+<span class="ln">5</span>  <span class="tok-prop">currentlyInterning</span><span class="tok-punc">:</span> <span class="tok-bool">true</span><span class="tok-punc">,</span>
+<span class="ln">6</span>  <span class="tok-prop">loves</span><span class="tok-punc">:</span> <span class="tok-str">"clean code & shipping fast"</span>
+<span class="ln">7</span><span class="tok-punc">}</span><span class="tok-punc">;</span>
+<span class="ln">8</span>
+<span class="ln">9</span><span class="tok-var">console</span><span class="tok-punc">.</span><span class="tok-fn">log</span><span class="tok-punc">(</span><span class="tok-tmpl">`Hi, I'm <span id="typedName"></span><span class="type-cursor">|</span>`</span><span class="tok-punc">)</span><span class="tok-punc">;</span></code></pre>
+          </div>
+          <div class="editor-statusbar">
+            <span><i class="bi bi-git"></i> main</span>
+            <span>UTF-8</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <h1 class="hero-heading">Building things<br> for the <span class="highlight">web</span>,<br> one commit at a time.</h1>
+        <p class="hero-sub">I'm Kalavani A — a full-stack developer intern who turns ideas into responsive, functional interfaces and the APIs that power them.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="#projects" class="btn btn-run"><i class="bi bi-play-fill"></i> Run projects</a>
+          <a href="#contact" class="btn btn-outline-terminal"><i class="bi bi-send"></i> Get in touch</a>
+        </div>
+        <div class="d-flex gap-3 mt-4 social-row">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://linkedin.com/in/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="mailto:your.email@example.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span></span>scroll</div>
+</header>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section-block">
+  <div class="container">
+    <div class="section-head">
+      <p class="file-label">// about.js</p>
+      <h2>Who's building this?</h2>
+    </div>
+    <div class="row gy-4 align-items-start">
+      <div class="col-lg-5">
+        <div class="about-card">
+          <div class="about-avatar">KA</div>
+          <h3>Kalavani A</h3>
+          <p class="text-muted-2">Full-Stack Developer Intern</p>
+          <ul class="about-meta list-unstyled">
+            <li><i class="bi bi-briefcase"></i> Currently interning</li>
+            <li><i class="bi bi-code-slash"></i> Front-end &amp; back-end curious</li>
+            <li><i class="bi bi-geo-alt"></i> Open to remote &amp; on-site roles</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <p class="lead-text">
+          I'm a developer who enjoys the full journey of building a product — sketching the interface,
+          styling it until it feels right, then wiring up the server that brings it to life.
+        </p>
+        <p class="text-muted-2">
+          My toolkit right now centers on HTML, CSS, JavaScript and Bootstrap on the front end,
+          with Node.js and Express.js powering things behind the scenes — all tracked and shipped
+          through GitHub. I'm currently deepening that stack through a live internship, applying
+          what I learn to real, shipped work rather than just tutorials.
+        </p>
+        <div class="row g-3 mt-2">
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <span class="stat-num">7</span>
+              <span class="stat-label">Core tools</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <span class="stat-num">1</span>
+              <span class="stat-label">Active internship</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Responsive builds</span>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <span class="stat-num">&infin;</span>
+              <span class="stat-label">Curiosity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="section-block section-alt">
+  <div class="container">
+    <div class="section-head">
+      <p class="file-label">// package.json</p>
+      <h2>Dependencies I ship with</h2>
+    </div>
+
+    <div class="package-json-card">
+      <div class="editor-titlebar">
+        <div class="editor-dots">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+        </div>
+        <div class="editor-tabs"><button class="editor-tab active">package.json</button></div>
+      </div>
+      <div class="editor-body">
+        <pre class="code-block small"><code
+><span class="tok-punc">{</span>
+  <span class="tok-prop">"dependencies"</span><span class="tok-punc">:</span> <span class="tok-punc">{</span>
+    <span class="tok-str">"html"</span><span class="tok-punc">:</span> <span class="tok-str">"^5.0.0"</span><span class="tok-punc">,</span>
+    <span class="tok-str">"css"</span><span class="tok-punc">:</span> <span class="tok-str">"^3.0.0"</span><span class="tok-punc">,</span>
+    <span class="tok-str">"javascript"</span><span class="tok-punc">:</span> <span class="tok-str">"ES2023"</span><span class="tok-punc">,</span>
+    <span class="tok-str">"bootstrap"</span><span class="tok-punc">:</span> <span class="tok-str">"^5.3.3"</span><span class="tok-punc">,</span>
+    <span class="tok-str">"node"</span><span class="tok-punc">:</span> <span class="tok-str">"^20.0.0"</span><span class="tok-punc">,</span>
+    <span class="tok-str">"express"</span><span class="tok-punc">:</span> <span class="tok-str">"^4.19.0"</span>
+  <span class="tok-punc">}</span><span class="tok-punc">,</span>
+  <span class="tok-prop">"versionControl"</span><span class="tok-punc">:</span> <span class="tok-str">"github"</span>
+<span class="tok-punc">}</span></code></pre>
+      </div>
+    </div>
+
+    <div class="row g-3 mt-4 skills-grid">
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="skill-chip"><i class="bi bi-filetype-html"></i><span>HTML5</span><div class="chip-bar"><div style="width:92%"></div></div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="skill-chip"><i class="bi bi-filetype-css"></i><span>CSS3</span><div class="chip-bar"><div style="width:88%"></div></div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="skill-chip"><i class="bi bi-filetype-js"></i><span>JavaScript</span><div class="chip-bar"><div style="width:80%"></div></div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="skill-chip"><i class="bi bi-bootstrap-fill"></i><span>Bootstrap</span><div class="chip-bar"><div style="width:85%"></div></div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="skill-chip"><i class="bi bi-hexagon-fill"></i><span>Node.js</span><div class="chip-bar"><div style="width:70%"></div></div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="skill-chip"><i class="bi bi-server"></i><span>Express.js</span><div class="chip-bar"><div style="width:65%"></div></div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="skill-chip"><i class="bi bi-github"></i><span>GitHub</span><div class="chip-bar"><div style="width:82%"></div></div></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="skill-chip"><i class="bi bi-terminal-fill"></i><span>Git CLI</span><div class="chip-bar"><div style="width:75%"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INTERNSHIP ===== -->
+<section id="internship" class="section-block">
+  <div class="container">
+    <div class="section-head">
+      <p class="file-label">// internship.js</p>
+      <h2>Currently in progress</h2>
+    </div>
+
+    <div class="internship-card">
+      <div class="internship-status">
+        <span class="dot-live lg"></span>
+        <div>
+          <h3 class="mb-1">Software Development Internship</h3>
+          <p class="text-muted-2 mb-0">Status: <span class="status-pill">running</span></p>
+        </div>
+      </div>
+      <p class="text-muted-2 mt-3 mb-4">
+        Right now I'm interning as a developer, working across the stack — building interfaces,
+        integrating them with Node.js/Express services, and pushing everything through a proper
+        Git workflow on GitHub. It's where the fundamentals in my toolkit turn into real, reviewed,
+        shipped code.
+      </p>
+      <div class="progress-track">
+        <div class="progress-fill" style="width:60%"></div>
+      </div>
+      <div class="d-flex justify-content-between text-muted-2 small mt-2">
+        <span>Onboarded</span>
+        <span>In progress</span>
+        <span>Wrap-up</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="section-block section-alt">
+  <div class="container">
+    <div class="section-head">
+      <p class="file-label">// projects.js</p>
+      <h2>Featured build</h2>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="project-card">
+          <div class="project-card-top">
+            <span class="file-icon"><i class="bi bi-folder2-open"></i></span>
+            <span class="file-name">portfolio-website/</span>
+          </div>
+          <h3>Personal Portfolio Website</h3>
+          <p class="text-muted-2">
+            This very site — a code-editor-inspired portfolio built to present my skills,
+            internship progress and future projects. Designed mobile-first and built with
+            semantic HTML, custom CSS and Bootstrap components, brought to life with vanilla JS.
+          </p>
+          <div class="tech-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap 5</span>
+          </div>
+          <div class="d-flex gap-3 mt-4">
+            <a href="#top" class="btn btn-terminal btn-sm"><i class="bi bi-eye"></i> Live preview</a>
+            <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn-outline-terminal btn-sm"><i class="bi bi-github"></i> Source code</a>
+          </div>
+        </div>
+
+        <div class="project-card project-card-ghost mt-4">
+          <div class="project-card-top">
+            <span class="file-icon"><i class="bi bi-folder2"></i></span>
+            <span class="file-name">next-project/</span>
+          </div>
+          <h3>More on the way</h3>
+          <p class="text-muted-2 mb-0">
+            New builds land here as they ship during my internship — check back soon, or follow
+            along on GitHub.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section-block contact-section">
+  <div class="container">
+    <div class="section-head text-center mx-auto" style="max-width:640px;">
+      <p class="file-label justify-content-center">// contact.js</p>
+      <h2>Let's build something together</h2>
+      <p class="text-muted-2">Open to internship extensions, junior roles and freelance front-end work.</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-7">
+        <div class="terminal-window">
+          <div class="editor-titlebar">
+            <div class="editor-dots">
+              <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+            </div>
+            <div class="editor-tabs"><button class="editor-tab active">contact.sh</button></div>
+          </div>
+          <form id="contactForm" class="terminal-body" novalidate>
+            <p class="term-line">$ init contact_request</p>
+
+            <div class="mb-3">
+              <label class="term-label" for="nameInput">--name</label>
+              <input type="text" class="form-control term-input" id="nameInput" placeholder="your name" required>
+              <div class="invalid-feedback-custom">Please tell me your name.</div>
+            </div>
+
+            <div class="mb-3">
+              <label class="term-label" for="emailInput">--email</label>
+              <input type="email" class="form-control term-input" id="emailInput" placeholder="you@example.com" required>
+              <div class="invalid-feedback-custom">Please enter a valid email.</div>
+            </div>
+
+            <div class="mb-3">
+              <label class="term-label" for="messageInput">--message</label>
+              <textarea class="form-control term-input" id="messageInput" rows="4" placeholder="Tell me about the opportunity or project..." required></textarea>
+              <div class="invalid-feedback-custom">Don't leave the message empty.</div>
+            </div>
+
+            <button type="submit" class="btn btn-run w-100">
+              <i class="bi bi-send-fill"></i> send_message()
+            </button>
+
+            <p id="formResult" class="term-result mt-3"></p>
+          </form>
+        </div>
+
+        <div class="direct-links mt-4">
+          <a href="mailto:your.email@example.com"><i class="bi bi-envelope-fill"></i> your.email@example.com</a>
+          <a href="https://linkedin.com/in/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> linkedin.com/in/kalavani-a</a>
+          <a href="https://github.com/" target="_blank" rel="noopener"><i class="bi bi-github"></i> github.com/kalavani-a</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+    <p class="mb-0">&copy; <span id="year"></span> Kalavani A — <span class="text-muted-2">built with HTML, CSS, JS &amp; Bootstrap</span></p>
+    <div class="d-flex gap-3 social-row">
+      <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://linkedin.com/in/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="mailto:your.email@example.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<!-- Bootstrap JS bundle -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>
